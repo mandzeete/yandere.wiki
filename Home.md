@@ -8,7 +8,7 @@ yandere is a project for managing a server through browser by using a REST API.
 1) put yandere-0.1.0.jar file to /var/www/html folder
 
 
-If you don't want to compile the project, then you can get working yandere-0.1.0.jar from [https://github.com/mandzeete/yandere/blob/master/backup/build_2018_06_23_14_44_03/yandere-0.1.0.jar](https://github.com/mandzeete/yandere/blob/master/backup/build_2018_06_23_14_44_03/yandere-0.1.0.jar)
+If you don't want to compile the project, then you can get working yandere-0.1.0.jar from [https://github.com/mandzeete/yandere/blob/master/build/libs/yandere-0.1.0.jar](https://github.com/mandzeete/yandere/blob/master/build/libs/yandere-0.1.0.jar)
 
 2) add to /etc/rc.local file following lines (before "exit 0"):
 
