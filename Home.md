@@ -23,7 +23,7 @@ java -jar /var/www/html/yandere-0.1.0.jar &
 
 As rc.local is started by root, then it runs yandere also with root rights. You don't need sudo rights to use the API.
 
-API listens for POST requests in JSON format:
+POST requests should be in JSON format:
 ```
 {
   "Action": "normalCommand",
@@ -31,5 +31,8 @@ API listens for POST requests in JSON format:
 }
 ```
 where "Action" defines the type of request (for commands you need "normalCommand") and into the "Data" you can write your Linux command.
+
+
+API listens for requests at http://serverIP:8080 address.
 ### Requirements
 apache2 and java must be installed in the server.
