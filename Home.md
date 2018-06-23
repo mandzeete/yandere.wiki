@@ -1,0 +1,23 @@
+Welcome to the yandere wiki!
+
+yandere is a project for managing a server through browser by using a REST API.
+
+For using:
+1)put yandere-0.1.0.jar file to /var/www/html folder
+2)add to /etc/rc.local file following lines (before "exit 0"):
+
+ufw delete allow 8080
+ufw allow 8080
+java -jar /var/www/html/yandere-0.1.0.jar &
+3)restart the server
+
+As rc.local is started by root, then it runs yandere also with root rights. You don't need sudo rights to use the API.
+
+API listens for POST requests in JSON format:
+
+{
+  "Action": "normalCommand",
+  "Data": "whoami"
+}
+
+where "Action" defines the type of request (for commands you need "normalCommand") and into the "Data" you can write your Linux command.
