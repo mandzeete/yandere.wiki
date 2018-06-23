@@ -1,5 +1,5 @@
-### Welcome to the yandere wiki!
-
+## Welcome to the yandere wiki!
+### About:
 yandere is a project for managing a server through browser by using a REST API.
 
 ### For using:
@@ -29,3 +29,5 @@ API listens for POST requests in JSON format:
 }
 ```
 where "Action" defines the type of request (for commands you need "normalCommand") and into the "Data" you can write your Linux command.
+### Requirements
+apache2 and java must be installed in the server.
