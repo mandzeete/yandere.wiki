@@ -35,4 +35,4 @@ where "Action" defines the type of request (for commands you need "normalCommand
 
 API listens for requests at http://serverIP:8080 address.
 ### Requirements
-apache2 and java must be installed in the server.
+apache2 and java must be installed and running in the server.
